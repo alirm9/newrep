@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Route to Karaportti 2 - Task 7</title>
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #121212;
+      color: #f0f0f0;
+      max-width: 960px;
+      margin: 1.5rem auto;
+      padding: 0 1rem;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: #ffffff;
+    }
+
+    form {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    input[type="text"] {
+      flex: 1;
+      padding: 0.65rem 0.9rem;
+      border-radius: 6px;
+      border: 1px solid #333;
+      background-color: #1e1e1e;
+      color: #ffffff;
+      font-size: 1rem;
+    }
+
+    input[type="text"]:focus {
+      outline: none;
+      border-color: #007ac9;
+    }
+
+    input[type="submit"] {
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      border: none;
+      background-color: #007ac9;
+      color: #ffffff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #005f9e;
+    }
+
+    #trip-info {
+      background-color: #1e1e1e;
+      border-left: 4px solid #007ac9;
+      padding: 0.75rem 1rem;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+      min-height: 1.4rem;
+    }
+
+    #map {
+      height: 520px;
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid #333;
+    }
+  </style>
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <!-- Leaflet Polyline Encoded Plugin -->
+  <script src="https://unpkg.com/polyline-encoded@0.0.9/Polyline.encoded.js" defer></script>
+  <script src="task7.js" defer></script>
+</head>
+<body>
+  <h1>Route to Campus (Karaportti 2)</h1>
+
+  <form id="route-form">
+    <input id="address" type="text" placeholder="Enter starting address (e.g. Kamppi, Helsinki)" required>
+    <input type="submit" value="Show Route">
+  </form>
+
+  <div id="trip-info">Enter an address to see the route and schedule to Karaportti 2.</div>
+  <div id="map"></div>
+</body>
+</html>
